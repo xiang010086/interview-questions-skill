@@ -1,0 +1,4 @@
+interface:
+  display_name: "interview-questions"
+  short_description: "结合采访者背景、嘉宾真实经历和观众关注点，只输出编号采访问题"
+  default_prompt: "用 $interview-questions 结合我的背景、嘉宾资料和观众关注点，设计值得问的核心问题，只输出编号清单。"
